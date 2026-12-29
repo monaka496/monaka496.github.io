@@ -1,0 +1,27 @@
+# もなかのポートフォリオ
+
+> もなか (@monaka496) のポートフォリオサイト。運営しているWebメディア5つ、新着記事アンテナ、公開しているBloggerテンプレート制作物2つ、およびSNSアカウントを紹介しています。
+
+- Site URL: https://monaka496.github.io/
+- Author: もなか (@monaka496)
+- Language: ja
+
+## Operated Sites
+
+- [monaka](https://monaka496.com/): ガジェットやスマホ、デジタルツールのレビュー・検証ブログ（Next.js / microCMS / Cloudflare）。
+- [スマホのFAQ](https://faq.monaka496.com/): スマホの「ちょっと困った」を素早く解決するFAQサイト（Astro / microCMS / Tailwind CSS / Supabase）。
+- [もなクラ!!](https://minecraft.monaka.dev/): マインクラフトのゲーム日記・検証メモ（Astro / Pages CMS / Cloudflare Pages）。
+- [モバトピ](https://moba.monaka.dev/): モバイル・通信業界のニュースを自動収集・要約して配信するニュースサイト（Blogger / Google Apps Script / Gemini API）。
+- [シンクログ](https://www.monaka.dev/): 勉強したことや考えたこと、気になったことをまとめる雑記ブログ（Blogger）。
+
+## Works (OSS Templates)
+
+- [BFB-Bootstrap](https://www.monaka.dev/2022/06/bloggerbfbbootstrap.html): Bootstrap を採用した2カラム構成の無料Bloggerテンプレート。
+- [BFB-Bulma](https://www.monaka.dev/2022/07/bloggerbfbbulma.html): Bulma を採用した1カラム構成の無料Bloggerテンプレート。
+
+## Social Accounts
+
+- [X (Twitter)](https://x.com/monaka496): @monaka496
+- [Bluesky](https://bsky.app/profile/monaka496.bsky.social): @monaka496.bsky.social (placeholder URL — update if different)
+- [Mastodon](https://mastodon.social/@monaka496): @monaka496@mastodon.social (placeholder URL — update if different)
+- [GitHub](https://github.com/monaka496): github.com/monaka496
