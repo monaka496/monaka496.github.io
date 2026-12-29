@@ -1,19 +1,176 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="ja" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>もなか (monaka496) | Portfolio</title>
-  <meta name="description" content="もなか (monaka496) のポートフォリオ。個人サイト運営・Web開発・自宅サーバー構築などのまとめ。" />
-  
+  <!-- Favicon -->
+  <link rel="alternate icon" type="image/png" href="https://github.githubassets.com/favicons/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="https://github.githubassets.com/favicons/favicon.svg" />
+
+  <!-- SEO / Meta -->
+  <title>もなかのポートフォリオ | 運営サイト・制作物</title>
+  <meta name="description" content="もなか(@monaka496)のポートフォリオです。monaka・スマホのFAQ・もなクラ!!・モバトピ・シンクログなどの運営サイト、Bloggerテンプレート制作物(BFB-Bootstrap / BFB-Bulma)を紹介しています。" />
+  <link rel="canonical" href="https://monaka496.github.io/" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="もなか (@monaka496)" />
+
+  <!-- OGP / Twitter Card -->
+  <meta property="og:url" content="https://monaka496.github.io/" />
+  <meta property="og:site_name" content="もなかのポートフォリオ" />
+  <meta property="og:title" content="もなかのポートフォリオ" />
+  <meta property="og:description" content="もなか(@monaka496)のポートフォリオです。運営サイトや制作物などを紹介しています。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <!-- TODO: OGP画像を用意したら以下のコメントを外してURLを差し替えてください -->
+  <!-- <meta property="og:image" content="https://monaka496.github.io/ogp.png" /> -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@monaka496" />
+  <meta name="twitter:title" content="もなかのポートフォリオ" />
+  <meta name="twitter:description" content="もなか(@monaka496)のポートフォリオです。運営サイトや制作物などを紹介しています。" />
+  <!-- <meta name="twitter:image" content="https://monaka496.github.io/ogp.png" /> -->
+
+  <!-- Structured Data (JSON-LD @graph) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://monaka496.github.io/#person",
+        "name": "もなか",
+        "alternateName": "monaka496",
+        "url": "https://monaka496.github.io/",
+        "description": "個人メディアの運営やWeb開発・Blogger自作テンプレートの制作を行うクリエイター。",
+        "sameAs": [
+          "https://x.com/monaka496",
+          "https://bsky.app/profile/monaka496.bsky.social",
+          "https://mastodon.social/@monaka496",
+          "https://github.com/monaka496"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://monaka496.github.io/#website",
+        "url": "https://monaka496.github.io/",
+        "name": "もなかのポートフォリオ",
+        "description": "もなか(@monaka496)のポートフォリオ。運営サイト5つ、Bloggerテンプレート制作物2つを紹介。",
+        "inLanguage": "ja",
+        "author": {
+          "@id": "https://monaka496.github.io/#person"
+        },
+        "publisher": {
+          "@id": "https://monaka496.github.io/#person"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://monaka496.github.io/#itemlist",
+        "name": "運営サイト・制作物一覧",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebSite",
+              "name": "monaka",
+              "url": "https://monaka496.com/",
+              "description": "ガジェットやスマホ、デジタルツールのレビュー・検証ブログ。Next.js / microCMS / Cloudflare。",
+              "inLanguage": "ja"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "WebSite",
+              "name": "スマホのFAQ",
+              "url": "https://faq.monaka496.com/",
+              "description": "スマホの「ちょっと困った」を素早く解決するFAQサイト。Astro / microCMS / Tailwind CSS / Supabase。",
+              "inLanguage": "ja"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebSite",
+              "name": "もなクラ!!",
+              "url": "https://minecraft.monaka.dev/",
+              "description": "マインクラフトのゲーム日記・検証メモ。Astro / Pages CMS / Cloudflare Pages。",
+              "inLanguage": "ja"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "WebSite",
+              "name": "モバトピ",
+              "url": "https://moba.monaka.dev/",
+              "description": "モバイル・通信業界のニュースを自動収集・要約して配信するニュースサイト。Blogger / Google Apps Script / Gemini API。",
+              "inLanguage": "ja"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "WebSite",
+              "name": "シンクログ",
+              "url": "https://www.monaka.dev/",
+              "description": "勉強したことや考えたことをまとめる雑記ブログ。Blogger。",
+              "inLanguage": "ja"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "BFB-Bootstrap",
+              "url": "https://www.monaka.dev/2022/06/bloggerbfbbootstrap.html",
+              "description": "Bootstrapを採用した2カラム構成の無料Bloggerテンプレート。",
+              "programmingLanguage": ["HTML", "CSS", "XML"],
+              "author": {
+                "@id": "https://monaka496.github.io/#person"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "BFB-Bulma",
+              "url": "https://www.monaka.dev/2022/07/bloggerbfbbulma.html",
+              "description": "Bulmaを採用した1カラム構成の無料Bloggerテンプレート。",
+              "programmingLanguage": ["HTML", "CSS", "XML"],
+              "author": {
+                "@id": "https://monaka496.github.io/#person"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E11J73NHWQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-E11J73NHWQ');
+  </script>
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
-  <!-- Google Fonts: Inter & Noto Sans JP -->
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
-  
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -24,313 +181,528 @@
           fontFamily: {
             sans: ['"Inter"', '"Noto Sans JP"', 'sans-serif'],
           },
-          colors: {
-            canvas: '#f4f6f9',
-            surface: '#ffffff',
-            ink: '#0f172a',
-            muted: '#64748b',
-          },
-          boxShadow: {
-            bento: '0 2px 12px -2px rgba(15, 23, 42, 0.04), 0 1px 3px 0 rgba(15, 23, 42, 0.02)',
-            'bento-hover': '0 10px 28px -6px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04)',
-          }
-        }
-      }
+        },
+      },
     };
   </script>
-
-  <style>
-    body {
-      background-color: #f4f6f9;
-      background-image: radial-gradient(#cbd5e1 0.8px, transparent 0.8px);
-      background-size: 24px 24px;
-    }
-    .bento-card {
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
-    }
-    .bento-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 28px -6px rgba(15, 23, 42, 0.08), 0 4px 10px -2px rgba(15, 23, 42, 0.04);
-      border-color: #cbd5e1;
-    }
-  </style>
 </head>
-<body class="text-ink antialiased selection:bg-slate-900 selection:text-white min-h-screen flex flex-col">
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-slate-900 selection:text-white">
 
-  <!-- Main Container -->
-  <main class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-16 flex-grow">
-
-    <!-- Top Minimal Bar -->
-    <header class="flex items-center justify-between mb-6 px-1">
-      <div class="flex items-center gap-2.5">
-        <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
-        <span class="text-xs font-medium tracking-wide text-slate-600 uppercase">monaka496.github.io</span>
-      </div>
-      <div class="text-xs font-medium text-slate-500 bg-white/80 backdrop-blur px-3 py-1.5 rounded-full border border-slate-200/80 shadow-sm tabular-nums" id="jst-clock">
-        JST --:--
-      </div>
-    </header>
-
-    <!-- Bento Grid -->
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-4 auto-rows-auto">
-
-      <!-- 1. Hero / Profile Card (2 cols x 2 rows on md+) -->
-      <section class="bento-card md:col-span-2 md:row-span-2 bg-surface rounded-3xl p-7 sm:p-8 border border-slate-200/80 shadow-bento flex flex-col justify-between">
-        <div>
-          <div class="flex items-center gap-4 mb-6">
-            <div class="w-16 h-16 rounded-2xl bg-slate-900 text-white flex items-center justify-center text-2xl font-bold shadow-sm select-none">
-              M
-            </div>
-            <div>
-              <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">もなか</h1>
-              <p class="text-sm text-muted font-medium">@monaka496</p>
-            </div>
-          </div>
-          <p class="text-slate-600 leading-relaxed text-[15px] mb-5">
-            Web開発・ガジェット検証・個人メディア運営を行っています。Astro や Next.js を中心とした静的サイト構築と、Raspberry Pi・Linux を使った自宅サーバー運用が好きです。
-          </p>
-          <div class="flex flex-wrap gap-2">
-            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-medium">Web Development</span>
-            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-medium">Self-Hosting</span>
-            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-medium">Gadgets</span>
-            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-medium">Minecraft</span>
-          </div>
-        </div>
-
-        <div class="pt-7 mt-7 border-t border-slate-100 flex items-center justify-between">
-          <div class="flex items-center gap-2 text-xs text-slate-500">
-            <i data-lucide="map-pin" class="w-4 h-4 text-slate-400"></i>
-            <span>Saitama, Japan</span>
-          </div>
-          <button
-            id="copy-url-btn"
-            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white text-xs font-medium transition-colors cursor-pointer"
-          >
-            <i data-lucide="link" class="w-3.5 h-3.5"></i>
-            <span>URLをコピー</span>
-          </button>
-        </div>
-      </section>
-
-      <!-- 2. Featured Site: monaka496.com (2 cols) -->
-      <a href="https://monaka496.com" target="_blank" rel="noopener noreferrer"
-         class="bento-card md:col-span-2 bg-surface rounded-3xl p-6 border border-slate-200/80 shadow-bento flex flex-col justify-between group">
-        <div class="flex items-start justify-between gap-4">
-          <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-            <i data-lucide="smartphone" class="w-5 h-5"></i>
-          </div>
-          <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-300 group-hover:text-slate-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
-        </div>
-        <div class="mt-5">
-          <div class="flex items-center gap-2 mb-1">
-            <h2 class="text-lg font-bold text-slate-900">monaka</h2>
-            <span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-blue-50 text-blue-700">Main Blog</span>
-          </div>
-          <p class="text-sm text-slate-600 leading-relaxed mb-3">
-            ガジェットやスマホ、暮らしを便利にするデジタルツールのレビュー・検証ブログ。
-          </p>
-          <p class="text-xs font-medium text-slate-400">Next.js · microCMS · Cloudflare</p>
-        </div>
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-3xl mx-auto px-4 sm:px-5 h-14 flex items-center justify-between gap-3">
+      <a href="#" class="text-sm font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0">
+        もなか<span class="hidden sm:inline">のポートフォリオ</span>
       </a>
-
-      <!-- 3. Site: faq.monaka496.com (1 col) -->
-      <a href="https://faq.monaka496.com" target="_blank" rel="noopener noreferrer"
-         class="bento-card md:col-span-1 bg-surface rounded-3xl p-6 border border-slate-200/80 shadow-bento flex flex-col justify-between group">
-        <div class="flex items-start justify-between">
-          <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center">
-            <i data-lucide="help-circle" class="w-5 h-5"></i>
-          </div>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-700 transition-colors"></i>
-        </div>
-        <div class="mt-5">
-          <h2 class="text-base font-bold text-slate-900 mb-1">スマホのFAQ</h2>
-          <p class="text-xs text-slate-600 leading-relaxed mb-2.5">
-            スマホの「ちょっと困った」を素早く解決するナレッジベース。
-          </p>
-          <p class="text-[11px] font-medium text-slate-400">Astro · Tailwind · Supabase</p>
-        </div>
-      </a>
-
-      <!-- 4. Site: minecraft.monaka.dev (1 col) -->
-      <a href="https://minecraft.monaka.dev" target="_blank" rel="noopener noreferrer"
-         class="bento-card md:col-span-1 bg-surface rounded-3xl p-6 border border-slate-200/80 shadow-bento flex flex-col justify-between group">
-        <div class="flex items-start justify-between">
-          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
-            <i data-lucide="blocks" class="w-5 h-5"></i>
-          </div>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-700 transition-colors"></i>
-        </div>
-        <div class="mt-5">
-          <h2 class="text-base font-bold text-slate-900 mb-1">もなクラ!!</h2>
-          <p class="text-xs text-slate-600 leading-relaxed mb-2.5">
-            マインクラフト統合版の攻略・検証・自宅サーバー運用メモ。
-          </p>
-          <p class="text-[11px] font-medium text-slate-400">Astro · Pages CMS · CF Pages</p>
-        </div>
-      </a>
-
-      <!-- 5. Site: moba.monaka.dev (2 cols) -->
-      <a href="https://moba.monaka.dev" target="_blank" rel="noopener noreferrer"
-         class="bento-card md:col-span-2 bg-surface rounded-3xl p-6 border border-slate-200/80 shadow-bento flex flex-col justify-between group">
-        <div class="flex items-start justify-between gap-4">
-          <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center">
-            <i data-lucide="newspaper" class="w-5 h-5"></i>
-          </div>
-          <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-300 group-hover:text-slate-700 transition-colors"></i>
-        </div>
-        <div class="mt-5">
-          <div class="flex items-center gap-2 mb-1">
-            <h2 class="text-base font-bold text-slate-900">モバトピ</h2>
-            <span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-amber-50 text-amber-700">Auto-Aggregated</span>
-          </div>
-          <p class="text-sm text-slate-600 leading-relaxed mb-2">
-            モバイル・通信業界のニュースを自動収集・要約して配信するニュースサイト。
-          </p>
-          <p class="text-xs font-medium text-slate-400">Blogger · Google Apps Script · Gemini API</p>
-        </div>
-      </a>
-
-      <!-- 6. Site: www.monaka.dev (1 col) -->
-      <a href="https://www.monaka.dev" target="_blank" rel="noopener noreferrer"
-         class="bento-card md:col-span-1 bg-surface rounded-3xl p-6 border border-slate-200/80 shadow-bento flex flex-col justify-between group">
-        <div class="flex items-start justify-between">
-          <div class="w-10 h-10 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center">
-            <i data-lucide="pen-line" class="w-5 h-5"></i>
-          </div>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-700 transition-colors"></i>
-        </div>
-        <div class="mt-5">
-          <h2 class="text-base font-bold text-slate-900 mb-1">シンクログ</h2>
-          <p class="text-xs text-slate-600 leading-relaxed mb-2.5">
-            日々の思考や技術メモを書き留める個人ログ。
-          </p>
-          <p class="text-[11px] font-medium text-slate-400">Blogger</p>
-        </div>
-      </a>
-
-      <!-- 7. GitHub Link Card (1 col) -->
-      <a href="https://github.com/monaka496" target="_blank" rel="noopener noreferrer"
-         class="bento-card md:col-span-1 bg-slate-900 text-white rounded-3xl p-6 border border-slate-800 shadow-bento flex flex-col justify-between group">
-        <div class="flex items-start justify-between">
-          <div class="w-10 h-10 rounded-xl bg-white/10 text-white flex items-center justify-center">
-            <i data-lucide="github" class="w-5 h-5"></i>
-          </div>
-          <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-white transition-colors"></i>
-        </div>
-        <div class="mt-5">
-          <h2 class="text-base font-bold mb-1">GitHub</h2>
-          <p class="text-xs text-slate-300 leading-relaxed">
-            ソースコード・自動化ワークフローを公開中
-          </p>
-        </div>
-      </a>
-
-      <!-- 8. Tech Stack & Environment (2 cols) -->
-      <section class="bento-card md:col-span-2 bg-surface rounded-3xl p-6 border border-slate-200/80 shadow-bento">
-        <div class="flex items-center gap-2 mb-4">
-          <i data-lucide="cpu" class="w-4 h-4 text-slate-500"></i>
-          <h2 class="text-sm font-bold text-slate-900">Tech Stack & Infra</h2>
-        </div>
-        <div class="grid grid-cols-2 gap-4 text-sm">
-          <div>
-            <p class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">Web / Dev</p>
-            <ul class="space-y-1.5 text-slate-700 text-xs font-medium">
-              <li>Astro / Next.js</li>
-              <li>Tailwind CSS / HTML / JS</li>
-              <li>microCMS / Pages CMS</li>
-              <li>Supabase / GitHub Actions</li>
-            </ul>
-          </div>
-          <div>
-            <p class="text-[11px] font-semibold text-slate-400 uppercase tracking-wider mb-2">Home Lab / Server</p>
-            <ul class="space-y-1.5 text-slate-700 text-xs font-medium">
-              <li>Raspberry Pi 4 (Ubuntu Server)</li>
-              <li>Zorin OS / Linux</li>
-              <li>Nextcloud / Tailscale VPN</li>
-              <li>Cloudflare Pages / Workers</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- 9. Interests & Hobbies (2 cols) -->
-      <section class="bento-card md:col-span-2 bg-surface rounded-3xl p-6 border border-slate-200/80 shadow-bento flex flex-col justify-between">
-        <div>
-          <div class="flex items-center gap-2 mb-4">
-            <i data-lucide="sparkles" class="w-4 h-4 text-slate-500"></i>
-            <h2 class="text-sm font-bold text-slate-900">Interests</h2>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200/70 text-xs font-medium text-slate-700">
-              <i data-lucide="music" class="w-3.5 h-3.5 text-slate-400"></i> Piano / MIDI
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200/70 text-xs font-medium text-slate-700">
-              <i data-lucide="gamepad-2" class="w-3.5 h-3.5 text-slate-400"></i> RPG / Minecraft
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200/70 text-xs font-medium text-slate-700">
-              <i data-lucide="train-front" class="w-3.5 h-3.5 text-slate-400"></i> Railway
-            </span>
-            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200/70 text-xs font-medium text-slate-700">
-              <i data-lucide="server" class="w-3.5 h-3.5 text-slate-400"></i> Home Server
-            </span>
-          </div>
-        </div>
-        <p class="text-xs text-slate-500 mt-5">
-          Python（midiutil）でのピアノMIDI生成や、静かな場所でのんびり過ごすのが好きです。
-        </p>
-      </section>
-
+      <nav aria-label="ページ内ナビゲーション" class="flex items-center gap-4 sm:gap-5 text-xs sm:text-sm font-medium text-slate-600 overflow-x-auto">
+        <a href="#blogs" class="hover:text-slate-900 transition-colors whitespace-nowrap">Sites</a>
+        <a href="#works" class="hover:text-slate-900 transition-colors whitespace-nowrap">Works</a>
+        <a href="#sns" class="hover:text-slate-900 transition-colors whitespace-nowrap">SNS</a>
+      </nav>
     </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-white border-b border-slate-200/80 py-14 sm:py-20 px-5" aria-labelledby="hero-heading">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-medium mb-4">
+        @monaka496
+      </p>
+      <h1 id="hero-heading" class="text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-3">
+        もなかのポートフォリオ
+      </h1>
+      <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-xl mx-auto mb-7">
+        個人メディアの運営や、Web開発・Blogger自作テンプレートの制作を行っています。
+      </p>
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <a href="#blogs"
+           class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-medium transition-colors">
+          運営サイトを見る
+          <i data-lucide="arrow-down" class="w-4 h-4"></i>
+        </a>
+        <a href="https://github.com/monaka496" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 text-xs sm:text-sm font-medium transition-colors">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content (1-column LP) -->
+  <main class="max-w-3xl mx-auto px-5 py-12 sm:py-16 space-y-16">
+
+    <!-- Blogs & Sites Section -->
+    <section id="blogs" aria-labelledby="blogs-heading" class="scroll-mt-20">
+      <div class="text-center mb-7">
+        <h2 id="blogs-heading" class="text-lg sm:text-xl font-bold text-slate-900">Blogs &amp; Sites</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">設計・構築・継続運用を行っているWebメディア</p>
+      </div>
+      <div class="space-y-4">
+
+        <!-- monaka496.com -->
+        <article>
+          <a href="https://monaka496.com/" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-blue-50 border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1.5">
+              <img src="https://www.google.com/s2/favicons?domain=monaka496.com&sz=128"
+                   alt="monaka のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-lg"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden text-blue-600 items-center justify-center" aria-hidden="true">
+                <i data-lucide="smartphone" class="w-6 h-6"></i>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-blue-600 transition-colors">monaka</h3>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-blue-50 text-blue-700 border border-blue-100">個人メディア</span>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 mt-0.5 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                ガジェット・スマートフォン・デジタルツールのレビューおよび検証ブログ。SEO・構造化データ・表示速度を意識した記事設計と配信環境を構築。
+              </p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Next.js</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">microCMS</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Cloudflare</span>
+                <span class="text-[11px] text-slate-400 ml-1">monaka496.com</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- faq.monaka496.com -->
+        <article>
+          <a href="https://faq.monaka496.com/" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-indigo-50 border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1.5">
+              <img src="https://faq.monaka496.com/apple-touch-icon.png"
+                   alt="スマホのFAQ のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-lg"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden text-indigo-600 items-center justify-center" aria-hidden="true">
+                <i data-lucide="help-circle" class="w-6 h-6"></i>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">スマホのFAQ</h3>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-indigo-50 text-indigo-700 border border-indigo-100">FAQサイト</span>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 mt-0.5 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                スマートフォンの「ちょっと困った」を素早く解決するナレッジベース。検索しやすい情報構造とFAQスキーマ（構造化データ）、DB連携による運用を実践。
+              </p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Astro</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">microCMS</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Tailwind CSS</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Supabase</span>
+                <span class="text-[11px] text-slate-400 ml-1">faq.monaka496.com</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- minecraft.monaka.dev -->
+        <article>
+          <a href="https://minecraft.monaka.dev/" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-emerald-50 border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1.5">
+              <img src="https://minecraft.monaka.dev/favicon.svg"
+                   alt="もなクラ!! のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-lg"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden text-emerald-600 items-center justify-center" aria-hidden="true">
+                <i data-lucide="box" class="w-6 h-6"></i>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-emerald-600 transition-colors">もなクラ!!</h3>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-100">ゲーム記録</span>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 mt-0.5 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                マインクラフトのプレイ日記・検証メモ。Git管理と親和性の高い Pages CMS を採用し、軽量な静的ビルド・Cloudflare Pages で自動デプロイ。
+              </p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Astro</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Pages CMS</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Cloudflare Pages</span>
+                <span class="text-[11px] text-slate-400 ml-1">minecraft.monaka.dev</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- moba.monaka.dev -->
+        <article>
+          <a href="https://moba.monaka.dev/" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-amber-50 border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1.5">
+              <img src="https://www.google.com/s2/favicons?domain=moba.monaka.dev&sz=128"
+                   alt="モバトピ のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-lg"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden text-amber-600 items-center justify-center" aria-hidden="true">
+                <i data-lucide="newspaper" class="w-6 h-6"></i>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-amber-600 transition-colors">モバトピ</h3>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-amber-50 text-amber-700 border border-amber-100">自動ニュース収集</span>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 mt-0.5 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                モバイル・通信業界の最新ニュースを自動収集・要約して配信するニュースサイト。定期バッチによる情報取得・記事下書き生成・SNS自動投稿の仕組みを構築。
+              </p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Blogger</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Google Apps Script</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Gemini API</span>
+                <span class="text-[11px] text-slate-400 ml-1">moba.monaka.dev</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- www.monaka.dev -->
+        <article>
+          <a href="https://www.monaka.dev/" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-slate-100 border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1.5">
+              <img src="https://www.google.com/s2/favicons?domain=www.monaka.dev&sz=128"
+                   alt="シンクログ のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-lg"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden text-slate-600 items-center justify-center" aria-hidden="true">
+                <i data-lucide="book-open" class="w-6 h-6"></i>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-slate-700 transition-colors">シンクログ</h3>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 text-slate-700 border border-slate-200">雑記ブログ</span>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 mt-0.5 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                学びや思考の整理、気になったトピックを継続的にまとめる個人ブログ。テンプレート改善や文章構成・検索流入の検証ベースとして長期運用。
+              </p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Blogger</span>
+                <span class="text-[11px] text-slate-400 ml-1">www.monaka.dev</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" aria-labelledby="works-heading" class="scroll-mt-20">
+      <div class="text-center mb-7">
+        <h2 id="works-heading" class="text-lg sm:text-xl font-bold text-slate-900">Works</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">公開しているOSSテンプレート・制作物</p>
+      </div>
+      <div class="space-y-4">
+
+        <!-- BFB-Bootstrap -->
+        <article>
+          <a href="https://www.monaka.dev/2022/06/bloggerbfbbootstrap.html" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-purple-50 border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1.5">
+              <img src="https://www.google.com/s2/favicons?domain=getbootstrap.com&sz=128"
+                   alt="BFB-Bootstrap のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-lg"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden w-full h-full rounded-lg bg-purple-600 text-white text-lg font-bold items-center justify-center" aria-hidden="true">B</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-purple-600 transition-colors">BFB-Bootstrap</h3>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-purple-50 text-purple-700 border border-purple-100">OSSテンプレート</span>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 mt-0.5 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Bootstrap を採用した2カラム構成の無料Bloggerテンプレート。レスポンシブ設計・可読性の高いタイポグラフィ・カスタマイズしやすいHTML構造を重視して制作。
+              </p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Blogger</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Bootstrap</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">2カラム</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+        <!-- BFB-Bulma -->
+        <article>
+          <a href="https://www.monaka.dev/2022/07/bloggerbfbbulma.html" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-teal-50 border border-slate-100 flex items-center justify-center shrink-0 overflow-hidden p-1.5">
+              <img src="https://www.google.com/s2/favicons?domain=bulma.io&sz=128"
+                   alt="BFB-Bulma のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-lg"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden w-full h-full rounded-lg bg-teal-500 text-white text-lg font-bold items-center justify-center" aria-hidden="true">B</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-2 min-w-0">
+                  <h3 class="text-base font-bold text-slate-900 group-hover:text-teal-600 transition-colors">BFB-Bulma</h3>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium bg-teal-50 text-teal-700 border border-teal-100">OSSテンプレート</span>
+                </div>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 mt-0.5 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1.5 leading-relaxed">
+                Bulma を採用した1カラム構成の無料Bloggerテンプレート。記事閲覧に集中できるミニマルなレイアウトと、シンプルなコード構成を目指して設計・公開。
+              </p>
+              <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Blogger</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">Bulma</span>
+                <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">1カラム</span>
+              </div>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SNS Section (Footer直前 / 並び順: X, Bluesky, Mastodon, GitHub) -->
+    <section id="sns" aria-labelledby="sns-heading" class="scroll-mt-20">
+      <div class="text-center mb-7">
+        <h2 id="sns-heading" class="text-lg sm:text-xl font-bold text-slate-900">SNS</h2>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">日々の発信やコード公開を行っているアカウント</p>
+      </div>
+      <div class="space-y-4">
+
+        <!-- 1. X (Twitter) -->
+        <article>
+          <a href="https://x.com/monaka496" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-slate-900 border border-slate-900 flex items-center justify-center shrink-0 overflow-hidden p-2">
+              <img src="https://www.google.com/s2/favicons?domain=x.com&sz=128"
+                   alt="X (Twitter) のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-md"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+              <span class="hidden text-white text-xl font-bold leading-none" aria-hidden="true">𝕏</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-base font-bold text-slate-900 group-hover:text-slate-700 transition-colors">X (Twitter)</h3>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                ブログ更新のお知らせや、ガジェット・Web開発まわりのつぶやきを投稿しています。
+              </p>
+              <p class="text-xs text-slate-400 mt-2">@monaka496</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- 2. Bluesky -->
+        <!-- TODO: Bluesky のアカウントURL・ハンドルを実際のURLに差し替えてください -->
+        <article>
+          <a href="https://bsky.app/profile/monaka496.bsky.social" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-sky-50 border border-sky-100 flex items-center justify-center shrink-0 overflow-hidden p-2">
+              <img src="https://www.google.com/s2/favicons?domain=bsky.app&sz=128"
+                   alt="Bluesky のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-md"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden text-sky-600 items-center justify-center" aria-hidden="true">
+                <i data-lucide="cloud" class="w-6 h-6"></i>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-base font-bold text-slate-900 group-hover:text-sky-600 transition-colors">Bluesky</h3>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                更新情報の共有や、日常・技術トピックの気軽な発信を行っています。
+              </p>
+              <p class="text-xs text-slate-400 mt-2">@monaka496.bsky.social</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- 3. Mastodon -->
+        <!-- TODO: Mastodon のインスタンスURL・アカウントURLを実際のURLに差し替えてください -->
+        <article>
+          <a href="https://mastodon.social/@monaka496" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center shrink-0 overflow-hidden p-2">
+              <img src="https://www.google.com/s2/favicons?domain=mastodon.social&sz=128"
+                   alt="Mastodon のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-md"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+              <span class="hidden text-indigo-600 text-lg font-bold leading-none" aria-hidden="true">M</span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">Mastodon</h3>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                Fediverse 上でも記事の更新通知やメモなどを共有しています。
+              </p>
+              <p class="text-xs text-slate-400 mt-2">@monaka496@mastodon.social</p>
+            </div>
+          </a>
+        </article>
+
+        <!-- 4. GitHub (最後) -->
+        <article>
+          <a href="https://github.com/monaka496" target="_blank" rel="noopener noreferrer"
+             class="group flex items-start gap-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-sm hover:border-slate-300 hover:shadow transition-all">
+            <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-slate-50 border border-slate-200/70 flex items-center justify-center shrink-0 overflow-hidden p-2">
+              <img src="https://www.google.com/s2/favicons?domain=github.com&sz=128"
+                   alt="GitHub のアイコン"
+                   loading="lazy"
+                   decoding="async"
+                   class="w-full h-full object-contain rounded-md"
+                   onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+              <span class="hidden text-slate-800 items-center justify-center" aria-hidden="true">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                </svg>
+              </span>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-base font-bold text-slate-900 group-hover:text-slate-700 transition-colors">GitHub</h3>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-300 group-hover:text-slate-600 shrink-0 transition-colors"></i>
+              </div>
+              <p class="text-sm text-slate-600 mt-1 leading-relaxed">
+                作成したBloggerテンプレートやWebサイト、自動化スクリプトのソースコードを公開しています。
+              </p>
+              <p class="text-xs text-slate-400 mt-2">github.com/monaka496</p>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
   </main>
 
   <!-- Footer -->
-  <footer class="max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 text-center text-xs text-slate-400">
-    © <span id="year">2026</span> もなか (monaka496). All rights reserved.
+  <footer class="border-t border-slate-200/80 bg-white py-10 px-5 text-center">
+    <a href="https://x.com/monaka496" target="_blank" rel="noopener noreferrer"
+       class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-slate-900 hover:bg-slate-800 text-white text-sm font-medium transition-colors mb-6">
+      @monaka496 をフォローする
+    </a>
+
+    <!-- Footer SNS Icon Links (X, Bluesky, Mastodon, GitHub) -->
+    <div class="flex items-center justify-center gap-3 mb-6">
+      <a href="https://x.com/monaka496" target="_blank" rel="noopener noreferrer"
+         aria-label="X (Twitter)"
+         title="X (Twitter)"
+         class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center transition-colors p-2.5">
+        <img src="https://www.google.com/s2/favicons?domain=x.com&sz=64"
+             alt=""
+             loading="lazy"
+             decoding="async"
+             class="w-full h-full object-contain rounded-sm"
+             onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+        <span class="hidden text-xs font-bold text-slate-700" aria-hidden="true">𝕏</span>
+      </a>
+      <!-- TODO: Bluesky のアカウントURLに差し替えてください -->
+      <a href="https://bsky.app/profile/monaka496.bsky.social" target="_blank" rel="noopener noreferrer"
+         aria-label="Bluesky"
+         title="Bluesky"
+         class="w-10 h-10 rounded-full bg-slate-100 hover:bg-sky-100 flex items-center justify-center transition-colors p-2.5">
+        <img src="https://www.google.com/s2/favicons?domain=bsky.app&sz=64"
+             alt=""
+             loading="lazy"
+             decoding="async"
+             class="w-full h-full object-contain rounded-sm"
+             onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+        <span class="hidden text-sky-600 items-center justify-center" aria-hidden="true">
+          <i data-lucide="cloud" class="w-4 h-4"></i>
+        </span>
+      </a>
+      <!-- TODO: Mastodon のアカウントURLに差し替えてください -->
+      <a href="https://mastodon.social/@monaka496" target="_blank" rel="noopener noreferrer"
+         aria-label="Mastodon"
+         title="Mastodon"
+         class="w-10 h-10 rounded-full bg-slate-100 hover:bg-indigo-100 flex items-center justify-center transition-colors p-2.5">
+        <img src="https://www.google.com/s2/favicons?domain=mastodon.social&sz=64"
+             alt=""
+             loading="lazy"
+             decoding="async"
+             class="w-full h-full object-contain rounded-sm"
+             onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+        <span class="hidden text-xs font-bold text-indigo-600" aria-hidden="true">M</span>
+      </a>
+      <a href="https://github.com/monaka496" target="_blank" rel="noopener noreferrer"
+         aria-label="GitHub"
+         title="GitHub"
+         class="w-10 h-10 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center transition-colors p-2.5">
+        <img src="https://www.google.com/s2/favicons?domain=github.com&sz=64"
+             alt=""
+             loading="lazy"
+             decoding="async"
+             class="w-full h-full object-contain rounded-sm"
+             onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');this.nextElementSibling.classList.add('flex');" />
+        <span class="hidden text-slate-700 items-center justify-center" aria-hidden="true">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+
+    <div class="flex items-center justify-center gap-4 text-xs text-slate-400">
+      <p>&copy; <span id="year">2026</span> もなか (@monaka496)</p>
+      <span aria-hidden="true">·</span>
+      <a href="#" class="hover:text-slate-600 transition-colors">Top</a>
+    </div>
   </footer>
 
-  <!-- Toast Notification -->
-  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-xs font-medium px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-200">
-    URLをコピーしました
-  </div>
-
   <script>
-    // Initialize Lucide icons
     lucide.createIcons();
-
-    // Dynamic Year
     document.getElementById('year').textContent = new Date().getFullYear();
-
-    // JST Clock
-    function updateClock() {
-      const now = new Date();
-      const formatter = new Intl.DateTimeFormat('ja-JP', {
-        timeZone: 'Asia/Tokyo',
-        hour: '2-digit',
-        minute: '2-digit',
-        hour12: false
-      });
-      document.getElementById('jst-clock').textContent = `JST ${formatter.format(now)}`;
-    }
-    updateClock();
-    setInterval(updateClock, 1000 * 30);
-
-    // Copy URL button
-    const copyBtn = document.getElementById('copy-url-btn');
-    const toast = document.getElementById('toast');
-
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(window.location.href);
-        toast.classList.remove('opacity-0');
-        toast.classList.add('opacity-100');
-        setTimeout(() => {
-          toast.classList.remove('opacity-100');
-          toast.classList.add('opacity-0');
-        }, 2000);
-      } catch (e) {
-        alert('URL: ' + window.location.href);
-      }
-    });
   </script>
 </body>
 </html>
